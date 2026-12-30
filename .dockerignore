@@ -1,0 +1,16 @@
+
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git/
+.vscode/
+.ipynb_checkpoints/
+notebooks/
+data/
+kafka/
+streaming/
+airflow/
+database/
+*.log
+.env

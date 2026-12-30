@@ -1,0 +1,79 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv-dashboard/
+.venv/
+venv/
+
+# Environment secrets
+.env
+
+# Dataset
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model artifacts
+models/*
+!models/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Tests
+.pytest_cache/
+.coverage
+
+# Additional environment protection
+.env.*
+!.env.example
+
+# Python coverage
+.coverage
+htmlcov/
+
+# Airflow logs
+airflow/logs/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+.venv-dashboard/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+
+# Data and model artifacts
+data/
+models/
+*.joblib
+*.pkl
+
+# Logs and test artifacts
+logs/
+airflow/logs/
+.pytest_cache/
+.coverage
+htmlcov/
+
+docker-compose.yml.backup
