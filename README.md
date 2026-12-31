@@ -403,14 +403,10 @@ No broken requirements found.
 - Add CI/CD using GitHub Actions.
 - Deploy the platform to a cloud environment.
 
-## Security
-
-- Environment variables are stored outside source control.
-- Virtual environments and generated files are excluded from Git.
-- Database credentials should be configured securely.
-- Production deployments should use appropriate authentication and access controls.
 
 ## Author
+
+Ajayi Akinpelumi Michael
 
 Developed as an end-to-end Machine Learning Engineering project demonstrating fraud detection, model development, real-time data streaming, database integration, workflow orchestration, and application monitoring.
 
