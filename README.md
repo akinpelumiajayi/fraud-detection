@@ -157,7 +157,7 @@ Install the following before running the project:
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/akinpelumiajayi/fraud-detection.git
 cd fraud-detection-ml
 ```
 
